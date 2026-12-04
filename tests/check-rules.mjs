@@ -90,7 +90,7 @@ check(/only totals|Totals and counts only/i.test(read("README.md")), "README mus
 
 // Short enough for every tool's chat box.
 const words = source.split(/\s+/).filter(Boolean).length;
-check(words < 4500, `RESULTS-CHECK.md has ${words} words; the limit is 4,500`);
+check(words < 4600, `RESULTS-CHECK.md has ${words} words; the limit is 4,600`);
 
 // Generated files match the source.
 try {

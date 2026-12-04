@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.1 (5 Dec 2026)
+
+- Goals tied to a deadline can be measured once, on that date.
+- A belief given without its "wrong if" line is asked for, or left out with the reason.
+- Anything that could let strangers see people's data now gets a one-line pointer to Open Door Check.
+Tested end to end on a second app (a document tracker for a bookkeeping practice) with all six tools in order.
+
 ## 0.1.0 (4 Dec 2026)
 
 First version. Two jobs:
