@@ -1,0 +1,16 @@
+{
+  "name": "results-check",
+  "owner": {
+    "name": "Kat Moore"
+  },
+  "metadata": {
+    "description": "Results Check: a free tool that sets a goal you can count for your app and checks the real numbers against it."
+  },
+  "plugins": [
+    {
+      "name": "results-check",
+      "source": "./plugins/results-check",
+      "description": "Find out whether what you built is doing what you said it would. A goal you can count, the things that mustn't get worse, and a check of the real numbers against them."
+    }
+  ]
+}

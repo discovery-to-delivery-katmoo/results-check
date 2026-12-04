@@ -1,0 +1,23 @@
+{
+  "name": "results-check",
+  "displayName": "Results Check",
+  "version": "0.1.0",
+  "description": "Find out whether what you built is doing what you said it would. Your AI assistant sets a goal you can count, the things that mustn't get worse and when to check, shows where each number will come from, then compares the real numbers with what you agreed and lays out what they could mean.",
+  "author": {
+    "name": "Kat Moore"
+  },
+  "repository": "https://github.com/discovery-to-delivery-katmoo/results-check",
+  "license": "CC-BY-NC-4.0",
+  "keywords": [
+    "metrics",
+    "results",
+    "success-measures",
+    "lovable",
+    "founders",
+    "read-only"
+  ],
+  "homepage": "https://www.kathrynmoore.eu/#products",
+  "documentationUrl": "https://github.com/discovery-to-delivery-katmoo/results-check#readme",
+  "supportUrl": "https://github.com/discovery-to-delivery-katmoo/results-check/issues",
+  "privacyPolicyUrl": "https://github.com/discovery-to-delivery-katmoo/results-check#privacy"
+}
