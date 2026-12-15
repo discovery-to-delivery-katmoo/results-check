@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.2 (15 Dec 2026)
+
+- README: example prompts to help you get started.
+- Safety Net is now called Safety Net Tests; links updated.
+
 ## 0.1.1 (5 Dec 2026)
 
 - Goals tied to a deadline can be measured once, on that date.

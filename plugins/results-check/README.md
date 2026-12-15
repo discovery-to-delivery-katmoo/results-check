@@ -109,6 +109,14 @@ Paste the prompts it gives you into a new, normal Claude Code chat.
 
 If you run it before the check date, it tells you it's too early to judge and offers to show the numbers so far, without a verdict.
 
+## Example prompts
+
+Paste the instructions, then one of these under them. In Claude Code, type the same after `/results-check:run`.
+
+- **Setting up, before launch:** `My goal: 7 in 10 clients send everything by 31 January. Help me set up how to count it.`
+- **At check time:** `It's been 6 weeks since launch. Check my results against the plan.`
+- **Too early to tell:** `I launched 2 weeks ago. What do the numbers so far show?`
+
 ## What the verdicts mean
 
 - **Met** or **Not met:** the check date and the minimum amount were reached, and the numbers did or didn't reach your target. The minimum is the least activity needed for a fair answer, such as 150 bookings. "(close)" means a handful either way would change the answer.
@@ -122,7 +130,7 @@ Results Check never calls a result a success or a failure, and it never says you
 - It doesn't sign in to your dashboards or your live app. You bring the numbers.
 - It never asks about individual people, only totals. It won't suggest tracking what one person does.
 - It doesn't choose what you do next. It lays out the options.
-- It doesn't check whether your app works, is easy to use or is secure. For those, use [Safety Net](https://github.com/discovery-to-delivery-katmoo/safety-net), [UX Check](https://github.com/discovery-to-delivery-katmoo/ux-check) and [Open Door Check](https://github.com/discovery-to-delivery-katmoo/open-door-check).
+- It doesn't check whether your app works, is easy to use or is secure. For those, use [Safety Net Tests](https://github.com/discovery-to-delivery-katmoo/safety-net-tests), [UX Check](https://github.com/discovery-to-delivery-katmoo/ux-check) and [Open Door Check](https://github.com/discovery-to-delivery-katmoo/open-door-check).
 
 ## Works with the other tools
 
@@ -140,6 +148,6 @@ Results Check doesn't collect, store or send anything. It runs inside the AI too
 
 ## About
 
-Made by Kat Moore. Version 0.1.1, December 2026. See [CHANGELOG.md](https://github.com/discovery-to-delivery-katmoo/results-check/blob/main/CHANGELOG.md) for what changed.
+Made by Kat Moore. Version 0.1.2, December 2026. See [CHANGELOG.md](https://github.com/discovery-to-delivery-katmoo/results-check/blob/main/CHANGELOG.md) for what changed.
 
 You can use it for free on your own apps, and on apps you build for clients, including as part of paid work. You can share and adapt it, with credit. What you can't do is sell it, or sell results checks made with it as your own product or service. Licence: [CC BY-NC 4.0](https://github.com/discovery-to-delivery-katmoo/results-check/blob/main/LICENSE), with this added permission from Kat Moore.
